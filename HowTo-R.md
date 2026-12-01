@@ -1,7 +1,7 @@
 # DGE Analysis in R
 Differential gene expression analysis (DGE) identifies genes whose expression levels change between two or more conditions. RNA sequencing
 (RNA-seq) is a high-throughput method for sequencing RNA molecules. RNA-seq reveals the gene expression, or the transcriptome, of the sample at 
-a specific time. DGE analysis allows researchers to compare expression data across different groups, times, or treatments to uncover biological pathways, biomarkers, treatment responses, and much more! Here we will use R to analyze publicly available RNAseq data to explore and replicate RNAseq work from a study
+a specific time. DGE analysis allows researchers to compare expression data across different groups, times, or treatments to uncover biological pathways, biomarkers, treatment responses, and much more! Here we will use R to analyze publicly available RNAseq data to explore and replicate RNAseq work from a study.
 
 # Getting Started with R
 Working in R starts with downloading R! Download R at https://cran.r-project.org/. Be sure to download the correct version of R for your device. If you are on a Windows device, you can download the base package.
