@@ -33,6 +33,12 @@ After the packages are installed, you will need load them into your current sess
 ```
 library("limma")
 ```
+You'll also want to make sure to set your working directory in R to the same place that the files you'll be working with are. If you don't, the program will not be able to find the files you want to work with as you begin writing your code, and you will receive an error message. You can set your working directory using the setwd() command.
+```
+setwd("your directory')
+```
+Alternatively, if you are working in RStudio you can go to Session > Set Working Directory and define your directory there.
+
 From here, the tutorial can be followed step by step, though you may want to make sure that the metadata in your dataset isn't causing errors down the road. If it does result in errors, you can take off the columns of metadata by nulling various columns of the dataset. What is important to have in your dataset is the gene ID and row names that correspond to your .tsv file that you made earlier on. After you have read your table in R and piped it into expression_data, you can null a column in R by using the format:
 ```
 expression_data$gene_name=NULL
