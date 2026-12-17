@@ -19,6 +19,13 @@ From here, you can extrapolate from your dataset and make a .tsv document (via s
 Finally, you can open up RStudio and begin the Harvard tutorial at https://informatics.fas.harvard.edu/resources/tutorials/differential-expression-analysis/#differential-expression-analysis-a-worked-example-in-r. The tutorial recites this as well, but you need to download packages before you can get started so you can run the scripts correctly. The packages you need to download are tidyverse, edgeR, limma, and ggrepel. To download tidyverse onto your device, you can use the install.packages tool:
 ```
 install.packages("tidyverse")
+Before installing packages through BiocManager, make sure BiocManager is installed in R. If it is not already installed, run the following command:
+
+```r
+install.packages("BiocManager")
+```
+
+This will allow you to install the Bioconductor packages needed for differential gene expression analysis.
 ```
 You'll need to install the remaining packages through BiocManager, so the code will look like:
 ```
