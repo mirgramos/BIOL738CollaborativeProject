@@ -51,6 +51,18 @@ Another problem that might come about with too much metadata is the data getting
 ```
 expression_data <-read.table("GSE319495_gene_count.txt",header=TRUE,row.names="gene_id",sep="\t",quote="")
 ```
+### Checking the Data
+
+Before continuing with the differential gene expression analysis, it is helpful to verify that the dataset was imported correctly. The following commands can be used to inspect the data in R:
+
+```r
+head(expression_data)
+dim(expression_data)
+str(expression_data)
+```
+
+The head() function displays the first few rows, dim() shows the number of rows and columns, and str() provides information about the structure and data types. These commands can help identify formatting issues before proceeding with the analysis.
+
 Once you've cleared up this information, you should be able to run through the Harvard tutorial smoothly! When copying and pasting from the Harvard tutorial, you will need to change the terms used to match the terms that are pertinent to your dataset.
 
 Happy coding!
